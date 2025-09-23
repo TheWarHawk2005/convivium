@@ -1,0 +1,147 @@
+:root {
+    --background: #E6E2DD;
+    --surface: #fffcf8;
+    --text-regular: #3B2F2F;
+    --text-important: #201919;
+    --primary: #3e4e5e;
+    --secondary: #6A1E1E;
+}
+
+@font-face {
+    font-family: 'high-tower-text';
+    src: url('./assets/fonts/HTOWERT.TTF');
+}
+
+@font-face {
+    font-family: 'lusitana';
+    src: url('./assets/fonts/Lusitana-Regular.ttf');
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text-regular);
+    font-size: 1.2rem;
+    font-family: 'lusitana';
+}
+
+p {
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'high-tower-text';
+}
+
+section {
+    height: fit-content;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-content {
+    width: 100%;
+    min-height: 20rem;
+    margin: 5rem 12%;
+}
+
+.section-header {
+    font-size: 2rem;
+    color: var(--primary);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.double-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: fit-content;
+    width: 100%;
+    gap: 2rem;
+
+    /* lock any images to the right width */
+    img {
+        width: 100%;
+    }
+}
+
+#hero {
+    height: 80lvh;
+    background-image: url('./assets/art/library.jpg');
+    background-size: cover;
+    background-position: 50% 100%;
+}
+
+#hero-content {
+    color: var(--background);
+    text-align: center;
+}
+
+#hero-wordmark {
+    font-size: 6rem;
+    font-family: 'high-tower-text';
+}
+
+#hero-summary {
+    display: block;
+    font-size: 2rem;
+}
+
+#introduction {}
+
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.article-card {
+    position: relative;
+    cursor: pointer;
+    background-color: var(--surface);
+    text-align: center;
+    box-shadow: 0 1em 3em -1em #47525d2e;
+    transition: .3s ease;
+}
+
+.article-card:hover {
+    box-shadow: 0 2em 4em -0em #47525d4d;
+
+}
+
+.article-card-img {
+    height: 25lvh;
+    width: 100%;
+    background-color: var(--text-important);
+    object-position: 50% 50%;
+    object-fit: cover;
+}
+
+.article-card-body {
+    padding: 1rem;
+}
+
+.article-card-title {
+    font-size: 2rem;
+    font-family: 'high-tower-text';
+    font-weight: bold;
+    color: var(--text-important);
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.article-card-date {
+    display: block;
+    font-size: 1rem;
+}

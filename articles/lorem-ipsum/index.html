@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Convivium</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../article.css">
+</head>
+
+
+<body>
+    <main>
+        <div id="split-container">
+            <div id="article">
+                <div id="article-header">
+                    <h1 id="header-title"></h1>
+                    <span id="header-author"></span>
+                    <span id="header-date"></span>
+                    <img id="banner" src="./banner.png">
+                </div>
+
+                <div id="article-body">
+                    <div id="article-text">
+                        <zero-md no-shadow manual src="./raw.md">
+                            <template id="custom-styles">
+                                <style>
+                                    @import "../markdown.css";
+                                </style>
+                            </template>
+                        </zero-md>
+                    </div>
+                </div>
+            </div>
+
+            <div id="sidebar">
+                <div id="metadata-display">
+                    <div id="author-container">
+                        <img id="sidebar-author-image" onclick="window.location=`/authors/${this.dataset.authorId}/`" data-authorId="">
+                        <span id="sidebar-author" onclick="window.location=`/authors/${this.dataset.authorId}/`" data-authorId=""></span>
+                        <span id="sidebar-author-bio">
+
+                        </span>
+                        
+                    </div>
+                </div>
+                <div id="latest-posts-list" class="articles-list">
+                    <span class="sidebar-section-header">Latest Posts</span>
+                </div>
+            </div>
+
+        </div>
+
+
+    </main>
+</body>
+
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/zero-md@3?register"></script>
+<script src="../article.js"></script>
+<script>
+    fetchArticleMetadata('lorem-ipsum')
+</script>
+
+</html>
